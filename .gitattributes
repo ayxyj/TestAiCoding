@@ -1,0 +1,16 @@
+# 统一规范换行符行为
+* text=auto
+
+# 特定文本文件使用 LF
+*.java text eol=lf
+*.xml  text eol=lf
+*.properties text eol=lf
+*.yml  text eol=lf
+*.json text eol=lf
+
+# shell 脚本必须用 LF（否则无法运行）
+*.sh   text eol=lf
+
+# Windows 脚本可用 CRLF
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
